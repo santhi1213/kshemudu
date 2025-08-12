@@ -1,0 +1,105 @@
+.meme-gallery {
+  max-width: 800px; /* Increase carousel width */
+  max-height: 500px; /* Increase carousel height */
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+.meme-gallery Slider{
+  width: 1500px;
+  border-radius: 10px;
+}
+
+.meme-slide {
+  text-align: center;
+  padding: 10px;
+  background-color: #fff8dc;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+  animation: slideIn 1s ease-in-out, pulse 3s infinite ease-in-out;
+}
+
+.meme-slide img {
+  width: 100%;
+  height: 400px; 
+  object-fit: contain;
+  border-radius: 8px;
+  transition: transform 1s ease-in-out, filter 0.5s ease;
+  animation: rotateZoom 1.5s ease-in-out;
+  border: none;
+  outline: none;
+}
+
+.meme-slide img:hover {
+  transform: scale(1.1) rotateY(10deg);
+  filter: brightness(1.2);
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes rotateZoom {
+  from {
+    transform: scale(0.8) rotateY(45deg);
+  }
+  to {
+    transform: scale(1) rotateY(0);
+  }
+}
+
+@keyframes fadeInText {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.meme-slide p {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.slick-prev,
+.slick-next {
+  width: 100px; /* Increased width */
+  height: 0px; /* Increased height */
+  z-index: 1000;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  font-size: 80px; /* Increase icon size */
+  color: #ffd700; /* Custom color for the buttons */
+}
+
+/* Adjust positioning */
+.slick-prev {
+  left: -60px; /* Moves the button further left */
+}
+
+.slick-next {
+  right: -60px; /* Moves the button further right */
+}
